@@ -1,0 +1,20 @@
+signal_category,signal_name,value,unit,year,source,notes
+Market Size,Biodiversity credit market potential (2030),2,USD Billion,2023,WEF / McKinsey,Voluntary market demand estimate
+Market Size,Biodiversity credit market potential (2050),69,USD Billion,2023,WEF / McKinsey,Long-term growth scenario
+Market Size,Voluntary carbon market transaction value (2021),2,USD Billion,2022,Ecosystem Marketplace,Peak before credibility concerns slowed growth
+Market Size,Nature-based solutions investment needed annually (2025-2030),200,USD Billion,2023,UNEP,Annual gap between current investment and need
+AI Adoption,Companies using AI for environmental monitoring,34,Percent,2023,Deloitte Digital Trends,Share of large environmental firms using AI for monitoring
+AI Adoption,Reduction in manual image review time with AI pre-filtering,75,Percent,2024,Peer-reviewed wildlife monitoring literature,Average across camera-trap studies
+AI Adoption,Cost reduction in biodiversity monitoring with remote sensing AI,40,Percent,2023,Nature Tech Collective,Compared to full manual field survey programmes
+AI Adoption,Accuracy of AI species classification (benchmark),92,Percent,2024,iNaturalist Challenge 2021 / YOLOv10 studies,Top benchmark models on defined species sets
+AI Adoption,F1 score for AI curlew detection (YOLOv10 study),95,Percent,2024,Peer-reviewed camera-trap study,Well-defined species and setup
+Regulatory Pressure,Companies subject to TNFD-aligned disclosure (2023 onwards),1000,Count,2023,TNFD,Large companies committing to TNFD disclosure
+Regulatory Pressure,EU companies required to report biodiversity under CSRD,50000,Count,2024,EU CSRD / ESRS E4,Phased rollout; 500+ employee companies from 2024
+Regulatory Pressure,Science-Based Targets for Nature (SBTN) corporate adopters,200,Count,2024,SBTN,Companies that have committed to set nature targets
+Credibility Risk,Biodiversity credit projects flagged for greenwashing risk,30,Percent,2023,BCG,BCG estimate of current market integrity concerns
+Credibility Risk,Carbon credit projects invalidated or disputed (2023),25,Percent,2023,Ecosystem Marketplace,Credibility crisis in voluntary carbon market
+Hype Signal,AI vendors targeting ESG / nature sector (estimated new entrants),250,Count,2023,Estimated from market scan,Approximate number of new AI-for-ESG vendor pitches
+Hype Signal,ESG / sustainability AI tools with peer-validated methodology,18,Percent,2023,Estimated from literature review,Very few tools have independently validated ecological methodology
+Data Availability,GBIF species occurrence records (global),1900,Million records,2024,GBIF Annual Report,Free and open access
+Data Availability,iNaturalist research-grade images in BioTrove,2700000,Image count,2023,BioTrove / HuggingFace,Available for AI training and benchmarking
+Data Availability,Global Forest Watch forest-loss coverage (years),24,Years,2024,Global Forest Watch,Annual data from 2000 to 2023
