@@ -37,7 +37,7 @@
 ## 3. Use Cases Considered
 
 ### Use Case A — AI-Supported MRV Dashboard (Screening Tool)
-**Description:** Build a Tableau-based decision tool that combines public biodiversity and forest-risk data to help screen potential project areas before committing to expensive fieldwork.
+**Description:** Build a decision tool that combines public biodiversity and forest-risk data to help screen potential project areas before committing to expensive fieldwork.
 
 **AI functions inside this use case:**
 - Public data aggregation from GBIF (biodiversity density) and GFW (forest-loss risk)

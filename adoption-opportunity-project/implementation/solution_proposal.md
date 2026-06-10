@@ -7,7 +7,7 @@
 
 ## 1. Executive Summary
 
-**Recommendation:** Invest now — in a small, focused 8–10 week pilot.
+**Recommendation:** Invest now — in a small, focused 15-18 week pilot.
 
 The strongest first AI investment for this company is an **AI-supported Monitoring, Reporting, and Verification (MRV) screening dashboard** that combines publicly available biodiversity and forest data with human expert validation, visualised in Tableau for CEO and buyer-facing decision-making.
 
@@ -34,7 +34,7 @@ This approach is:
 
 ### Solution name: AI-Supported MRV Screening Dashboard
 
-A Tableau-based decision tool that aggregates public biodiversity and forest-risk data to help the company assess whether a potential project area has sufficient evidence to justify deeper investment.
+An AI supported tool that helps with MRV processes and provides the information to take initial desicions regarding the project area. This is presented in a Tableau-based decision tool that aggregates public biodiversity and forest-risk data to help the company assess hether a potential project area has sufficient evidence to justify deeper investment.
 
 ### What it does
 
@@ -50,11 +50,11 @@ A Tableau-based decision tool that aggregates public biodiversity and forest-ris
 
 | Task | AI / Automated | Human |
 |------|---------------|-------|
-| Pull and aggregate public data | ✅ Automated | Sets criteria |
-| Flag data gaps | ✅ Automated | Interprets ecological significance |
-| Generate forest-risk signal | ✅ Automated | Contextualises in local policy/ecology |
-| Classify camera-trap images | ✅ AI-assisted (Phase 2) | Taxonomist validates |
-| Final investment recommendation | ❌ Not automated | Ecologist + CEO decide |
+| Pull and aggregate public data | Automated | Sets criteria |
+| Flag data gaps | Automated | Interprets ecological significance |
+| Generate forest-risk signal | Automated | Contextualises in local policy/ecology |
+| Classify camera-trap images | AI-assisted (Phase 2) | Taxonomist validates |
+| Final investment recommendation |  Not automated | Ecologist + CEO decide |
 | Credit issuance sign-off | ❌ Not automated | Compliance team decides |
 
 ---
@@ -107,7 +107,7 @@ A Tableau-based decision tool that aggregates public biodiversity and forest-ris
 
 1. The company currently spends 4–8 weeks screening each new project geography manually
 2. At least one team member (analyst or project manager) has 2–3 days per week available for the pilot
-3. The company has access to a laptop with Tableau Public (free) or Tableau Desktop
+3. The company has access to the necessary hardware
 4. Initial geographies for the pilot are in areas with reasonable GBIF and GFW data coverage
 5. An ecologist with relevant expertise is available for 1–2 days of expert validation during the pilot
 6. The company does not have a dedicated data engineer — all data processing uses simple CSV files and Tableau

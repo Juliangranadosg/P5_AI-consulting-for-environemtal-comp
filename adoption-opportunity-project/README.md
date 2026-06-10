@@ -10,7 +10,7 @@ This project presents a complete AI adoption business case for a small environme
 
 **Core question answered:** Where does market data show AI adoption is worth exploring for this sector and company size — and what should the first investment look like?
 
-**Recommendation:** Invest in a focused 8–10 week AI-supported MRV (Monitoring, Reporting, and Verification) screening dashboard pilot, using public data (GBIF, Global Forest Watch) and Tableau. Estimated cost: ~$15,000. Estimated payback: 5–9 months.
+**Recommendation:** Invest in a focused 15–18 week AI-supported MRV (Monitoring, Reporting, and Verification) screening dashboard pilot, using public data (GBIF, Global Forest Watch) and Tableau. Estimated cost: ~$15,000. Estimated payback: 5–9 months.
 
 ---
 

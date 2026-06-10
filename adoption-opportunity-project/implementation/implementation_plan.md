@@ -3,7 +3,7 @@
 
 ---
 
-## Week-by-Week Plan (8 Weeks)
+## Week-by-Week Plan (15 Weeks)
 
 | Week | Phase | Activities | Owner | Output |
 |------|-------|-----------|-------|--------|
@@ -44,14 +44,14 @@
 
 ## Phase 2 and Phase 3 Preview
 
-### Phase 2 — AI Field Monitoring (Weeks 9–24)
+### Phase 2 — AI Field Monitoring (Weeks 15–18)
 - Deploy pre-trained image classifier for camera-trap data
 - Integrate acoustic monitoring sensor data (BirdNET or ARBIMON)
 - Add satellite biomass estimation layer via GFW API
 - Estimated cost: $25,000–$35,000
 - Key dependency: at least one field site with camera traps or acoustic sensors operating
 
-### Phase 3 — Reporting Automation (Weeks 25–36)
+### Phase 3 — Reporting Automation (Weeks 6–8)
 - Use LLM (GPT-4 or equivalent) to draft TNFD-aligned project reports from structured Phase 1–2 data
 - Human expert review mandatory before any external publication
 - Estimated cost: $15,000–$20,000

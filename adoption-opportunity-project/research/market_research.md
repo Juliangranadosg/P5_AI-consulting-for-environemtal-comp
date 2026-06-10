@@ -14,7 +14,7 @@
 
 The company needs credible, measurable, and independently verifiable biodiversity and carbon outcomes.
 
-The bottleneck is not project generation. The bottleneck is **proving impact** in a way that buyers, regulators, investors, and host communities can trust.
+The bottleneck is **proving impact** in a way that buyers, regulators, investors, and host communities can trust.
 
 Manual Monitoring, Reporting, and Verification (MRV) is:
 - Expensive (requires field ecologists and repeated site visits)
