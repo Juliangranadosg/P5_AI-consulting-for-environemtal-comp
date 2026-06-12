@@ -3,7 +3,7 @@
 
 ---
 
-## Phase 1 — MRV Screening Dashboard (8 weeks)
+## Phase 1 — MRV Screening Dashboard (15-18 weeks)
 
 | Cost Item | Type | Estimate | Notes |
 |-----------|------|----------|-------|
@@ -21,7 +21,7 @@
 
 ---
 
-## Phase 2 — AI Field Monitoring (12–16 weeks)
+## Phase 2 — AI Field Monitoring (15–18 weeks)
 
 | Cost Item | Type | Estimate | Notes |
 |-----------|------|----------|-------|
@@ -37,7 +37,7 @@
 
 ---
 
-## Phase 3 — Reporting Automation (8–12 weeks)
+## Phase 3 — Reporting Automation (6–8 weeks)
 
 | Cost Item | Type | Estimate | Notes |
 |-----------|------|----------|-------|
@@ -45,7 +45,7 @@
 | LLM API costs (GPT-4 or equivalent) | Software | $500–$1,500 | Depends on report volume |
 | Expert review time | Labour | $3,200 | 8 days × $400/day |
 | Template and prompt engineering | Labour | $2,000 | One-time setup cost |
-| **Phase 3 Total** | | **~$11,700–$12,700** | |
+| **Phase 3 Total** | | **~$11,000** | |
 
 > Conservative estimate used in proposal: **$15,000–$20,000**
 
